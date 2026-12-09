@@ -1,0 +1,2 @@
+# .github
+AIMindsLab Organization Profile
